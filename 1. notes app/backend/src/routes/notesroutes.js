@@ -4,7 +4,7 @@ const router = express.Router();
 
 router.get('/',getAllNotes)
 router.post('/',postNote)
-router.put('/',updateNote)
-router.delete('/',delNotes)
+router.put('/:id',updateNote)
+router.delete('/:id',delNotes)
 
 module.exports={router}

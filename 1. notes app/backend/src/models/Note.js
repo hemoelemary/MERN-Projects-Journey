@@ -17,6 +17,7 @@ const noteSchema = new mongoose.Schema({
     timestamps:true
 })
 
-const noteModel = mongoose.model('model',noteSchema)
+
+const noteModel = mongoose.model('Notes',noteSchema)
 
 module.exports = {noteModel}

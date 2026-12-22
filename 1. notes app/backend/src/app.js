@@ -7,11 +7,13 @@ dotenv.config()
 
 console.log(process.env.Mongo_URI)
 const PORT = process.env.PORT || 5001
+// middleware
+app.use(express.json())
 //       prefix      routing object
 app.use('/api/notes',router)
 conn()
 
-app.use(express.json)
+
 // mongodb+srv://darelemary_db_user:7NWcSjkln9QzvPxf@cluster0.pbkl83k.mongodb.net/
 
 //endpoint
