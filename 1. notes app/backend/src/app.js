@@ -1,17 +1,25 @@
 const express = require('express');
 const {router} = require('./routes/notesroutes');
 const { conn } = require('./config/db');
-const dotenv = require('dotenv')
+const dotenv = require('dotenv');
+const rateLimiter = require('../middleware/rateLimiter');
+const cors = require('cors')
 const app = express()
 dotenv.config()
 
 console.log(process.env.Mongo_URI)
 const PORT = process.env.PORT || 5001
+conn()
+
 // middleware
-app.use(express.json())
+app.use(cors({
+    origin:['http://localhost:5173']
+}))
+app.use(express.json()) // middleware will parse JSON bodies to access req.body
+
+app.use(rateLimiter)
 //       prefix      routing object
 app.use('/api/notes',router)
-conn()
 
 
 // mongodb+srv://darelemary_db_user:7NWcSjkln9QzvPxf@cluster0.pbkl83k.mongodb.net/

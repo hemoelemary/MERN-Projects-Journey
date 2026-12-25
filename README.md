@@ -42,6 +42,16 @@ happend on server side
 sql best for complex queries and relation
 nosql best for fast changing or huge amount of data
 
+- middleware
+it is just a function runs in middle between request and response
+
+
+- Rate Limiting and 429 too many requests 
+
+preventing abuse stopping someone from making 1000 login attempts in a minute
+
+protecting servers from getting overwhelmed
+
 <a href='https://app.eraser.io/workspace/GlhY2F7ltehsjZ2z9phZ'>
 Board
 </a>
