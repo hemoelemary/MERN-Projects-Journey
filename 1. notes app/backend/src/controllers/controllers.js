@@ -77,6 +77,19 @@ const delNotes = async (req,res)=>{
     })
 }
 
+const getById = async (req,res)=>{
+    const id = req.params.id
+    const note = await noteModel.findById(id)
+    if(!note){
+        return res.status(400).json({
+            message:'not found'
+        })
+    }
+    return res.status(200).json({
+        note:note,
+        message:'succefully'
+    })
+}
 
 
-module.exports= {getAllNotes,postNote,updateNote,delNotes}
+module.exports= {getAllNotes,postNote,updateNote,delNotes,getById}

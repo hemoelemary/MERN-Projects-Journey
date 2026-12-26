@@ -13,8 +13,8 @@ function CreatePage({services}) {
     const form = Object.fromEntries(formData.entries())
     try{
       console.log(form)
-      const s = await services.create(form)
-      console.log(s)
+      await services.create(form)
+      nav('/')
     }catch(err){
       return err
     }
