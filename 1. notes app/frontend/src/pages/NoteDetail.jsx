@@ -3,7 +3,7 @@ import {useEffect,useState} from 'react'
 import {useParams} from 'react-router'
 import { ChevronLeft } from 'lucide-react'
 import { useNavigate } from 'react-router'
-
+import {toast} from 'react-hot-toast'
 function NoteDetail({services}) {
   const [note,setNote]=useState({title:'',content:''})
   const {id} = useParams()
@@ -24,6 +24,7 @@ function NoteDetail({services}) {
       }
       console.log(returned)
       nav('/')
+      toast.success('Updated successfully')
       return returned
     }
     updating();

@@ -72,9 +72,7 @@ const delNotes = async (req,res)=>{
             message:'internal sever error'
         })
     }
-    res.status(200).json({
-        message:'done'
-    })
+   
 }
 
 const getById = async (req,res)=>{

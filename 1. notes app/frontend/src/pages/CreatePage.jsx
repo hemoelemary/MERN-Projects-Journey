@@ -1,6 +1,7 @@
 import React from 'react'
 import { ChevronLeft } from 'lucide-react'
 import { useNavigate } from 'react-router'
+import {toast} from 'react-hot-toast'
 function CreatePage({services}) {
   const nav = useNavigate()
   const backHandler=()=>{
@@ -15,6 +16,7 @@ function CreatePage({services}) {
       console.log(form)
       await services.create(form)
       nav('/')
+      toast.success('created successfully')
     }catch(err){
       return err
     }

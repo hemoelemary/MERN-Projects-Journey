@@ -1,6 +1,7 @@
 import {SquarePen,Trash} from 'lucide-react'
 import {useNavigate} from 'react-router'
 import {useEffect,useState} from 'react'
+import {toast} from 'react-hot-toast'
 function HomePage({services}) {
   const nav = useNavigate()
   const editHandler = (id)=>{
@@ -8,7 +9,7 @@ function HomePage({services}) {
   }
   const deleteHandler = async(id)=>{
     await services.delete(id) 
-  
+    toast.success('deleted successfully')
   }
   const [notes,setNotes]=useState([])
   const [loading,isLoading]=useState(true)
