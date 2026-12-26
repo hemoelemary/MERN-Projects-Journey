@@ -55,3 +55,39 @@ protecting servers from getting overwhelmed
 <a href='https://app.eraser.io/workspace/GlhY2F7ltehsjZ2z9phZ'>
 Board
 </a>
+
+# Projects
+> ThinkBoard Notes app
+<img src='Notes 1.png'/>
+<img src='Notes 2.png'/>
+<img src='Notes 3.png'/>
+<img src='Notes 4.png'/>
+
+I spent 4 days working on a new project 🔥
+My main goal for this project was to try new things and explore new concepts. It’s a full MERN stack project, so I literally spent two days on the backend and two days on the frontend.
+Let’s start with the backend:
+The first new thing I learned is the concept of rate limiting. If I have multiple users using the application, I want to set a limit for each user to a specific number of requests within a certain timeframe. Imagine if someone sent 1,000 requests to the server in a short period—it could crash if several people did that.
+That’s where rate limiting comes in. Using each user's ID, for example, I add middleware to limit requests using Upstash.
+The second thing I learned is using the .env file. I’ve been hearing about it for a long time, but I didn't really focus on it until I decided to understand it in this project.
+In this file, we store things like our MongoDB URI for the database connection, or the frontend URL that we want to allow in the CORS configuration to connect to the backend.
+The third thing I learned is in the package.json file. There is an object called scripts where—whether on the frontend or backend—you can set up shortcuts for commands. For example, npm run app can run node app.js, just like the well-known npm run dev runs vite.
+The fourth thing is using timestamps, new, and sort—you’ll see them in the video.
+Now, moving on to the frontend:
+I used DaisyUI and spent some time exploring it. I found some really powerful and clean components for cards, buttons, and loading states.
+I also used lucide-react, which is a great icon library.
+I also integrated react-hot-toast for the toast notifications that pop up when you click a button, for instance.
+Additionally, I used Axios to create an instance containing the base API URL I want to connect to, so I don't have to repeat the API link and specific headers every single time. After that, I created a services object containing all the CRUD operations I needed (get, put, post, delete) and passed it as props to my pages. That way, I just call the method by its key and pass the id and data (in the case of a put request, for example).
+Frontend:
+• React.js
+• Axios
+• DaisyUI
+• lucide-react
+• react-hot-toast
+Backend:
+• Node.js
+• Express.js
+• Nodemon
+• Mongoose
+• Upstash
+• dotenv
+Honestly, I learned so much from this ❤️
